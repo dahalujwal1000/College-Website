@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Green Valley College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Green Valley College</div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Green Valley College</h1>
+            <p>Empowering students to achieve excellence in academics, research, and community service.</p>
+            <a href="admissions.html" class="btn">Apply Now</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://source.unsplash.com/400x250/?education,book" alt="Academic Excellence">
+                    <div class="card-content">
+                        <h3>Academic Excellence</h3>
+                        <p>Our dedicated faculty and modern curriculum prepare students for successful careers.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/400x250/?campus,students" alt="Campus Life">
+                    <div class="card-content">
+                        <h3>Vibrant Campus Life</h3>
+                        <p>Clubs, sports, and cultural events create a vibrant student experience.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/400x250/?career,office" alt="Career Support">
+                    <div class="card-content">
+                        <h3>Career Support</h3>
+                        <p>Internships, placements, and career counseling to launch your future.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Latest News</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://source.unsplash.com/400x250/?research,lab" alt="News 1">
+                    <div class="card-content">
+                        <h3>New Research Center Opens</h3>
+                        <p>Our state-of-the-art research facility opens doors to innovative projects.</p>
+                        <a href="#" class="btn btn-outline">Read More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/400x250/?award,ceremony" alt="News 2">
+                    <div class="card-content">
+                        <h3>Student Leadership Awards</h3>
+                        <p>Recognizing outstanding student leaders across campus.</p>
+                        <a href="#" class="btn btn-outline">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Green Valley College is committed to providing quality education and fostering innovation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="about.html">About</a>
+                <a href="academics.html">Academics</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>123 College Avenue, Green Valley</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Email: info@gvc.edu</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Green Valley College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('header nav ul');
+        menuToggle.addEventListener('click', () => {
+            navUl.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

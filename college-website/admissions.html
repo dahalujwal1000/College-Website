@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - Green Valley College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Green Valley College</div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html" class="active">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: url('https://source.unsplash.com/1600x800/?admission,students');">
+        <div class="hero-content">
+            <h1>Welcome Future Students</h1>
+            <p>Begin your journey at Green Valley College.</p>
+            <a href="#apply" class="btn">Apply Now</a>
+        </div>
+    </section>
+
+    <section class="section" id="apply">
+        <div class="container">
+            <h2 class="section-title">How to Apply</h2>
+            <ol style="max-width: 800px; margin: 0 auto 2rem; line-height: 1.8;">
+                <li><strong>Explore Programs:</strong> Review our undergraduate and graduate programs.</li>
+                <li><strong>Prepare Documents:</strong> Gather transcripts, test scores, and personal statement.</li>
+                <li><strong>Complete Application:</strong> Fill out the online application form.</li>
+                <li><strong>Pay Fee:</strong> Submit the application fee (waivers available).</li>
+                <li><strong>Submit & Track:</strong> Submit your application and monitor its status.</li>
+            </ol>
+            <a href="#" class="btn btn-outline">Download Application Guide (PDF)</a>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Admission Requirements</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Undergraduate</h3>
+                        <ul>
+                            <li>High school diploma or equivalent</li>
+                            <li>Minimum GPA 3.0 (varies by program)</li>
+                            <li>Standardized test scores (SAT/ACT) – optional for 2026</li>
+                            <li>English proficiency (TOEFL/IELTS) for international students</li>
+                            <li>Personal statement & letters of recommendation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Graduate</h3>
+                        <ul>
+                            <li>Bachelor’s degree from accredited institution</li>
+                            <li>Minimum GPA 3.0</li>
+                            <li>GRE/GMAT scores (program-specific)</li>
+                            <li>Statement of purpose</li>
+                            <li>Letters of recommendation (2-3)</li>
+                            <li>Resume/CV</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>International Students</h3>
+                        <ul>
+                            <li>Equivalent secondary education</li>
+                            <li>English proficiency (TOEFL iBT ≥80 or IELTS ≥6.5)</li>
+                            <li>Financial documentation</li>
+                            <li>Copy of passport</li>
+                            <li>Visa documentation assistance available</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Tuition & Financial Aid</h2>
+            <p>We offer competitive tuition rates and a variety of scholarships, grants, and work‑study opportunities.</p>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Undergraduate Tuition (2026‑27)</h3>
+                        <p>In‑state: $9,500 per year<br>Out‑of‑state: $18,000 per year<br>International: $20,000 per year</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Financial Aid Options</h3>
+                        <p>• Merit‑based scholarships<br>• Need‑based grants<br>• Work‑study programs<br>• Student loans</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>How to Apply for Aid</h3>
+                        <p>Complete the FAFSA (or equivalent) and submit the GVC Financial Aid Form by March 1.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Green Valley College is committed to providing quality education and fostering innovation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="academics.html">Academics</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Admissions Office<br>123 College Avenue, Green Valley<br>Phone: (123) 456-7890<br>Email: admissions@gvc.edu</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Green Valley College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('header nav ul');
+        menuToggle.addEventListener('click', () => {
+            navUl.classList.toggle('open');
+        });
+    </script</body>
+</html>

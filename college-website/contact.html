@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Green Valley College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Green Valley College</div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: url('https://source.unsplash.com/1600x800/?contact,university');">
+        <div class="hero-content">
+            <h1>Get in Touch</h1>
+            <p>We're here to help you with any questions.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>General Inquiries</h3>
+                        <p><strong>Phone:</strong> (123) 456-7890</p>
+                        <p><strong>Email:</strong> info@gvc.edu</p>
+                        <p><strong>Office Hours:</strong> Mon‑Fri, 8:00 AM – 5:00 PM</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Admissions Office</h3>
+                        <p><strong>Phone:</strong> (123) 456-7891</p>
+                        <p><strong>Email:</strong> admissions@gvc.edu</p>
+                        <p><strong>Location:</strong> Administration Building, Room 101</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Financial Aid</h3>
+                        <p><strong>Phone:</strong> (123) 456-7892</p>
+                        <p><strong>Email:</strong> finaid@gvc.edu</p>
+                        <p><strong>Location:</strong> Student Services Center, Room 205</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Campus Tours</h3>
+                        <p><strong>Phone:</strong> (123) 456-7893</p>
+                        <p><strong>Email:</strong> tours@gvc.edu</p>
+                        <p><strong>Schedule:</strong> Mon‑Fri, 10:00 AM & 2:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Send Us a Message</h2>
+            <form action="#" method="POST">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem;">
+                    <div>
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your full name">
+                    </div>
+                    <div>
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                </div>
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Subject of your message">
+                </div>
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <p style="font-size: 0.9rem; color: #666;">* Required fields</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Campus Map</h2>
+            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: var(--radius); box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+                <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.018873396322!2d-73.98542848457752!3d40.74881707932683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda3cf%3A0x889d0c0ec475e3e8!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1623456789012" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <p style="margin-top: 1rem; font-size: 0.9rem; text-align:center;">Green Valley College – 123 College Avenue, Green Valley</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Green Valley College is committed to providing quality education and fostering innovation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="academics.html">Academics</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>123 College Avenue, Green Valley</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Email: info@gvc.edu</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Green Valley College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('header nav ul');
+        menuToggle.addEventListener('click', () => {
+            navUl.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

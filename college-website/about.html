@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Green Valley College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Green Valley College</div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: url('https://source.unsplash.com/1600x800/?college,campus');">
+        <div class="hero-content">
+            <h1>About Us</h1>
+            <p>Our history, mission, and vision.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Our History</h2>
+            <p>Founded in 1985, Green Valley College has grown from a small community college to a leading institution known for academic excellence and community engagement.</p>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content" style="text-align:center;">
+                        <h3>1985</h3>
+                        <p>Founded as Green Valley Community College</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content" style="text-align:center;">
+                        <h3>1995</h3>
+                        <p>Achieved university college status</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content" style="text-align:center;">
+                        <h3>2005</h3>
+                        <p>Expanded to multiple campuses</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content" style="text-align:center;">
+                        <h3>2020</h3>
+                        <p>Launched online learning platform</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Mission & Vision</h2>
+            <div class="cards" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Mission</h3>
+                        <p>To provide accessible, high-quality education that empowers students to become innovative leaders and responsible citizens.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Vision</h3>
+                        <p>To be recognized nationally for excellence in teaching, research, and service, fostering a diverse and inclusive community of learners.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Leadership</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://source.unsplash.com/150x150/?person, suit" alt="President">
+                    <div class="card-content">
+                        <h3>Dr. Amanda Smith</h3>
+                        <p>President</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/150x150/?person,glasses" alt="VP Academic">
+                    <div class="card-content">
+                        <h3>Prof. John Doe</h3>
+                        <p>Vice President, Academic Affairs</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/150x150/?person,female" alt="VP Admin">
+                    <div class="card-content">
+                        <h3>Ms. Laura Chen</h3>
+                        <p>Vice President, Administration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Green Valley College is committed to providing quality education and fostering innovation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="academics.html">Academics</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>123 College Avenue, Green Valley</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Email: info@gvc.edu</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Green Valley College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('header nav ul');
+        menuToggle.addEventListener('click', () => {
+            navUl.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

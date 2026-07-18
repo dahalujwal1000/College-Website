@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academics - Green Valley College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Green Valley College</div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html" class="active">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: url('https://source.unsplash.com/1600x800/?university,classroom');">
+        <div class="hero-content">
+            <h1>Academic Programs</h1>
+            <p>Explore our diverse range of undergraduate and graduate programs.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Faculties & Programs</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://source.unsplash.com/300x200/?engineering,lab" alt="Engineering">
+                    <div class="card-content">
+                        <h3>Faculty of Engineering</h3>
+                        <p>Programs: Civil, Mechanical, Electrical, Computer Engineering</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/300x200/?business,meeting" alt="Business">
+                    <div class="card-content">
+                        <h3>Faculty of Business</h3>
+                        <p>Programs: Business Administration, Finance, Marketing, Entrepreneurship</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/300x200/?health,lab" alt="Health Sciences">
+                    <div class="card-content">
+                        <h3>Faculty of Health Sciences</h3>
+                        <p>Programs: Nursing, Pharmacy, Public Health, Biomedical Sciences</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/300x200/?books,library" alt="Liberal Arts">
+                    <div class="card-content">
+                        <h3>Faculty of Liberal Arts</h3>
+                        <p>Programs: English, History, Psychology, Sociology, Fine Arts</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/300x200/?science,lab" alt="Science">
+                    <div class="card-content">
+                        <h3>Faculty of Science</h3>
+                        <p>Programs: Biology, Chemistry, Physics, Mathematics, Environmental Science</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/300x200/?education,classroom" alt="Education">
+                    <div class="card-content">
+                        <h3>Faculty of Education</h3>
+                        <p>Programs: Early Childhood, Elementary, Secondary, Special Education</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Research & Innovation</h2>
+            <p>Our faculty and students engage in cutting-edge research across disciplines, supported by state-of-the-art labs and funding opportunities.</p>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content" style="text-align:center;">
+                        <h3>Research Centers</h3>
+                        <p>• Center for Renewable Energy<br>• Biomedical Innovation Lab<br>• Center for Entrepreneurship</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content" style="text-align:center;">
+                        <h3>Funding Opportunities</h3>
+                        <p>• Graduate Scholarships<br>• Undergraduate Research Grants<br>• Industry Partnerships</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content" style="text-align:center;">
+                        <h3>Student Publications</h3>
+                        <p>• Journal of Undergraduate Research<br>• Engineering Review<br>• Business Review</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Green Valley College is committed to providing quality education and fostering innovation.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="academics.html">Academics</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>123 College Avenue, Green Valley</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Email: info@gvc.edu</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Green Valley College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('header nav ul');
+        menuToggle.addEventListener('click', () => {
+            navUl.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>
